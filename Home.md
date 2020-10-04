@@ -3,7 +3,7 @@
 Hei og velkommen til internettgjengen sin wiki. Ja det er faktisk oss, den OG internettgjengen som startet fenomet vi liker å kalle for internettet for 1 måned siden. Vi har kommet langt i utviklingen av internettet og etter en måned med arbeid har vi laget 5 forskjellige versioner av HTML, med HTML5 som vårt nyeste barn vi elsker. Vi har også laget CSS for å gi litt liv og farge til HTML5.
 
 ## Hva gjør internettgjengen nå?  
-Alle er spente på hva internettgjengen bedriver med nå, og spenn setebeltet for dette kommer til å være helt vilt. Vi planlegger å lage det første spillet av sin sort, som vi kaller for et datingspill. Du kan finne nettsiden her: internettgjengen.org.ntnu.no/.
+Alle er spente på hva internettgjengen bedriver med nå, og spenn setebeltet for dette kommer til å være helt vilt. Vi planlegger å lage det første spillet av sin sort, som vi kaller for et datingspill. Du kan finne nettsiden her: [internettgjengen.org.ntnu.no/](internettgjengen).
 
 **Hva er et datingsspill?**  
 Takk for at du spurte. Et datingsspill er et slags spill som ligner veldig mye på PvP, som League og Legends eller andre lignende spill du finner i butikken. Den store forskjellen er at hvem som er din rival og hvem som er din lagkamerat er helt opp til deg. Målet med spillet er at DU skal faktisk klare å finne en person du kan være såpass glad i å kalle kjæreste. Ja, et datingsspill er et spill som foregår i virkeligheten gjennom det vi kaller for en internett applikasjon. Dette spillet er så enkelt at du bare logger deg på det vi liker å kalle for nettsiden vår, hvor du lager deg en ny bruker og leter etter nye matcher.
